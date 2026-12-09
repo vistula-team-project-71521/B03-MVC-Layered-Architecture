@@ -7,8 +7,8 @@ Basic Track · English
 
 | Student | ID | GitHub username | Actual individual contribution and evidence |
 |---|---|---|---|
-| Maksym Romanovskyi | 71614 | [fill in] | [describe your work and link commits or pull requests if available] |
-| Mykola Kuts | 71521 | [fill in] | [describe your work and link commits or pull requests if available] |
+| Maksym Romanovskyi | 71614 | vistula-team-project-71614 | Prepared half of the slides and co-produced the video. |
+| Mykola Kuts | 71521 | vistula-team-project-71521 | Prepared half of the slides and co-produced the video. |
 
 ## Submission links
 
@@ -25,19 +25,14 @@ Basic Track · English
 - Identify where to place task rules and describe how HTML and JSON can share them.
 - Use an example refactoring to explain the benefits and costs of an additional boundary.
 
-## Contents and planned timestamps
+## Video overview
 
-| Start | Slides | Topic |
-|---|---|---|
-| 00:00:00 | 1–2 | Introduction |
-| 00:02:47 | 3–7 | MVC roles |
-| 00:10:24 | 8–11 | Web MVC |
-| 00:16:47 | 12–14 | Layered architecture |
-| 00:21:20 | 15–24 | Java CRUD walkthrough |
-| 00:37:35 | 25–26 | Design trade-offs |
-| 00:40:49 | 27–28 | References |
+The presentation covers:
 
-The planned edit runs **44:03**. Update the timestamps after exporting the recording if the cuts change.
+- MVC: the roles of the Model, View, and Controller, with a web MVC example.
+- Layered architecture: presentation, business logic, and data access.
+- A Java CRUD walkthrough showing how a request moves through the controller, service, and repository.
+- Design trade-offs and references.
 
 ## Supporting material
 
