@@ -36,11 +36,11 @@ The presentation covers:
 
 ## Supporting material
 
-- [Narration script](narration/Narration_Script.docx) and [slide timing](narration/Slide_Timing.csv).
-- [Architecture diagrams](doc/Architecture.md) for a request, the layering, and two presentation entry points.
-- [Java CRUD walkthrough](examples/Java_Walkthrough.md) with annotated excerpts for controllers, DTOs, service, repository and a refactoring.
-- [Sources and course documents](references/Sources.md).
-- [Submission checklist](doc/Submission_Checklist.md).
+- [Narration script](Narration_Script.docx) and [slide timing](Slide_Timing.csv).
+- [Architecture diagrams](Architecture.md).
+- [Java CRUD walkthrough](Java_Walkthrough.md).
+- [Sources and course documents](Sources.md).
+- [Submission checklist](Submission_Checklist.md).
 
 The slides use a task manager as a theoretical example. Source excerpts describe behavior for the walkthrough. The repository includes no runnable application.
 
